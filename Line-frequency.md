@@ -1,4 +1,3 @@
-# Line Frequency
 Line frequency is the average time between each vehicle on a line.
 
 The frequency can be viewed in the timetable window by selecting: Lines -> [Line name].
