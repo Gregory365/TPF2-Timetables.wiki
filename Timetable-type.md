@@ -15,12 +15,12 @@ When a vehicle arrives in a station it will allocate itself to the [timetable sl
 - Supports enclosed slots ([00:00 -> 08:00], [02:00 -> 06:00])
 
 ## Unbunch
-Distributes the vehicles apart by a minimum duration, called the "Unbunch time". The "Unbunch time" should be at least 1 or 2 minutes less than the frequency.
+Distributes the vehicles apart by a minimum duration, called the "Unbunch time". The "Unbunch time" should be at least 1 or 2 minutes less than the [frequency](https://github.com/Gregory365/TPF2-Timetables/wiki/Line-frequency).
 
 When a vehicles arrives to a station it will add the "Unbunch time" to the departure time of the previous vehicle. It will then depart **no sooner** then this calculated time.
 
 ## AutoUnbunch
 Distributes the vehicles apart by a minimum duration, called the "Unbunch time", which is automatically calculated with a "Margin time"
-The "Unbunch time" is calculated by subtracting the "Margin time" from the frequency of the line. A "Margin time" of 1 minute is recommended. For lines with traffic, or are less frequent, a higher "Margin time" between 2 to 5 minutes should be used.
+The "Unbunch time" is calculated by subtracting the "Margin time" from the [frequency](https://github.com/Gregory365/TPF2-Timetables/wiki/Line-frequency) of the line. A "Margin time" of 1 minute is recommended. For lines with traffic, or are less frequent, a higher "Margin time" between 2 to 5 minutes should be used.
 
 Vehicles behave the same as Unbunch.
