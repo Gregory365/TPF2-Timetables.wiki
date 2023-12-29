@@ -1,7 +1,7 @@
 A timetable is a user-created schedule that defines what time a vehicle on a given [line](https://www.transportfever2.com/wiki/doku.php?id=gamemanual:linesvehicles#line_management) should depart at.
 To open the timetable window, load or create a game, then select the "Timetable" in the bottom left, next to your account.
 - You can view and edit a line's timetable in the timetable window by selecting: _Lines -> [Line name]_
-- You can view aggregated timetable information by a station in the timetable window by selecting: _Stations -> [Station name]_
+- You can view station aggregated timetable info in the timetable window by selecting: _Stations -> [Station name]_
 
 Timetables are cycled on a 60 minute clock, starting at 00:00 and ending at 59:59. The clock with reset at the end of the 60th minute.
 
