@@ -1,5 +1,5 @@
 # Overview
-This mod is called Timetables 1.3, and is branched from the original Timetables mod by Celmi.
+This mod is called Timetables 1.3, and is branched from the [original Timetables mod by Celmi](https://github.com/IncredibleHannes/TPF2-Timetables).
 
 ## Updates from the original mod
 - Supports multiple vehicles at the same station
