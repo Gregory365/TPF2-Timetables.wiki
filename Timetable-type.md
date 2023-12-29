@@ -1,4 +1,3 @@
-# Timetable type
 There are four types or timetable types: No timetable, Arr/Dep, Unbunch, and AutoUnbunch.
 
 ## No timetable
