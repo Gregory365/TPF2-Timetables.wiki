@@ -11,8 +11,8 @@ The timetable will contain the same stations as the line it belongs to. Each sta
 There are some options that can be applied to each line, that are all disabled by default. Usually, these can be ignored but they can provide some extra options for more fine control.
 
 ## Force departure
-When enabled, the vehicle will not wait for passengers to board or goods to be loaded before leaving the station at the calculated departure time, the vehicle will depart instantly.
-When force departure is disabled, the vehicle will depart only when all passengers/goods that can be loaded have been loaded, which may cause the vehicle to leave later than timetabled.
+When enabled, the vehicle will not wait for passengers to board or goods to be loaded before leaving the station. Therefore, at the calculated departure time, the vehicle will depart instantly.
+When force departure is disabled, the vehicle will depart only when all passengers/goods that can be loaded have been loaded, which may cause vehicles to leave later than timetabled.
 
 ## Min. wait enabled
 When enabled, the vehicles on the line will adhere to the minimum waiting times specified in the games line manager. For example, a station with a minimum wait time of 3 minutes and a train arriving at 04:15 would mean the vehicle must depart at or after 07:15.
